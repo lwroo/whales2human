@@ -101,6 +101,8 @@ interpretation audit, not a held-out test or biological replication. See the
 
 [T-1070 · Entry near the expected start](entry-deferral.md) · [Source and window sensitivity](deferral/README.md)
 
+[T-1152 · Two steady trains as a false sender cue](adeon-onsets/nearby.md) · @lwroo · exploratory receiver control.
+
 [T-1152 · ADEON acceleration forecast](adeon-onsets/) · [#1152](https://github.com/DenisSergeevitch/whales2human/pull/1152) · [All test dates and losses of the second track](adeon-onsets/results/days.csv)
 
 For the T02 [first-click timing test](../theories/current/first-beat.md), see the [inputs, commands and checks](first-beat-replay.md).
